@@ -1,7 +1,7 @@
-1:i§cAkuna§1MC:iakunamc.com:19132
-2:§9Play§aVerse:pvmg.blazebr.xyz:19138
-3:§cS§6T§eW§aM§bC§9P§dE:stwmcpebr.ddns.net:25986
-4:§cS§6u§ep§ae§br§9l§da§cn§6d:SuperLandCiTy.ddns.net:25575
-5:§l§cG§6A§eL§aA§bX§9Y§dS§cK§6Y§r:GalaxySky.sytes.net:25575
-6:§cP§6v§eP§aC§br§9a§df§ct:Play.pvpcraft.ru:19132
-7:§cK§6a§ez§au§bo§9S§dM§cP:KazuoSMP.run.place:5176
+1:i§cAkuna§1MC:i§cakuna§1mc.com:19132
+2:§9Play§aVerse:§9pvmg§a.blazebr.xyz:19138
+3:§cS§6T§eW§aM§bC§9P§dE:§cs§6t§ew§am§bc§9p§debr.ddns.net:25986
+4:§cS§6u§ep§ae§br§9l§da§cn§6d:§cS§6u§ep§ae§br§9l§da§cn§6dLandCiTy.ddns.net:25575
+5:§l§cG§6A§eL§aA§bX§9Y§dS§cK§6Y§r:§l§cG§6a§el§aa§bx§9y§dS§ck§6y.sytes.net:25575
+6:§cP§6v§eP§aC§br§9a§df§ct:§cP§6l§ea§ay§b.§9p§dv§cp§6c§er§aa§bf§9t§d.§cru:19132
+7:§cK§6a§ez§au§bo§9S§dM§cP:§cK§6a§ez§au§bo§9S§dM§cP.run.place:5176
