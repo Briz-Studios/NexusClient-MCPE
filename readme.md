@@ -42,15 +42,13 @@ O **NC Launcher 2.0** é o aplicativo oficial para baixar, gerenciar e acompanha
 
 ---
 
-## 📥 Como Baixar e Instalar
+## Como Baixar e Instalar
+
+> **Nota:** O site oficial **não faz download direto**. O APK fica disponível na aba **Releases** deste repositório.
 
 1. Acesse a aba **[Releases](https://github.com/miguelrs2025/NexusClient-MCPE/releases/latest)** deste repositório.
-2. Escolha o APK compatível com o seu dispositivo:
-   - **`NC Launcher_2.0universal.apk`** — Compatível com qualquer dispositivo Android *(recomendado)*.
-   - **`NC Launcher_2.0arm64-v8a.apk`** — Para a maioria dos celulares Android atuais (64-bit).
-   - **`NC Launcher_2.0armeabi-v7a.apk`** — Para celulares Android mais antigos (32-bit).
-   - **`NC Launcher_2.0x86.apk` / `x86_64.apk`** — Exclusivo para emuladores de PC (BlueStacks, LDPlayer, etc.).
-3. Instale o aplicativo, abra o **NC Launcher** e escolha a versão desejada do Nexus Client.
+2. Baixe o **`NC Launcher_2.0universal.apk`** (ou a versão compatível com a arquitetura do seu celular / emulador).
+3. Instale o arquivo APK, libere **fontes desconhecidas** se o Android pedir e, dentro do launcher, baixe e abra a versão do **Nexus Client** que você deseja.
 
 ---
 
