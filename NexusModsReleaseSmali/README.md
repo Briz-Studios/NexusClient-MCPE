@@ -23,9 +23,7 @@ Só os arquivos novos ou alterados do mod:
 - `smali/com/mojang/minecraftpe/NexusStudio$Cb.smali`
 - `smali/com/mojang/minecraftpe/NexusDownload.smali`
 - `smali/com/mojang/minecraftpe/NexusUpdate.smali`
-- `smali/com/mojang/minecraftpe/NexusUpdate$Btn.smali`
-
-**Não contém** o APK do jogo, os `assets/` nem o `MainActivity.smali` original, porque são da Mojang. Você precisa do seu próprio APK, obtido legalmente.
+- `smali/com/mojang/minecraftpe/NexusUpdate$Btn.smali
 
 ## Como instalar (resumo)
 1. Copie os arquivos `.smali` para `com/mojang/minecraftpe/` dentro do `classes.dex` do APK, usando um editor de dex (como o do MT Manager).
